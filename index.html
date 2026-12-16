@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pankaj Bhardwaj | Official Telegram Channel</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Noto Sans Devanagari for crisp Hindi/Hinglish readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans Devanagari', 'sans-serif'],
+                    },
+                    colors: {
+                        telegram: {
+                            DEFAULT: '#24A1DE',
+                            dark: '#1C88BD',
+                            glow: 'rgba(36, 161, 222, 0.35)'
+                        },
+                        slatebg: {
+                            950: '#070B14',
+                            900: '#0D1424',
+                            800: '#151F34'
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 4s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-6px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slatebg-950 text-slate-100 antialiased selection:bg-telegram selection:text-white pb-24 sm:pb-0 overflow-x-hidden">
+
+    <!-- Ambient Background Glow Effects -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-telegram/20 rounded-full blur-[120px]"></div>
+        <div class="absolute top-1/2 -right-32 w-[350px] h-[350px] bg-emerald-500/10 rounded-full blur-[100px]"></div>
+    </div>
+
+    <!-- Top Navigation Bar -->
+    <header class="relative z-10 border-b border-slate-800/80 bg-slatebg-950/80 backdrop-blur-md sticky top-0">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-telegram to-cyan-400 flex items-center justify-center shadow-lg shadow-telegram/25">
+                    <!-- Telegram Paper Plane SVG -->
+                    <svg class="w-5 h-5 text-white -ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                    </svg>
+                </div>
+                <span class="font-bold text-base sm:text-lg tracking-tight text-white">Pankaj Bhardwaj</span>
+            </div>
+
+            <a href="https://t.me/+p0jyR64bROQ2ZTJl" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slatebg-800 hover:bg-telegram text-xs sm:text-sm font-semibold text-white border border-slate-700 hover:border-telegram transition-all duration-200 shadow-sm">
+                <span>Join Channel</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="relative z-10">
+
+        <!-- 1. HERO SECTION -->
+        <section class="pt-10 pb-14 sm:pt-16 sm:pb-20 px-4 sm:px-6">
+            <div class="max-w-3xl mx-auto text-center">
+
+                <!-- Live Status & Official Badge -->
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs sm:text-sm font-medium mb-6">
+                    <span class="relative flex h-2.5 w-2.5">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                    </span>
+                    <span>Official Telegram Channel • <strong id="online-count" class="font-bold text-emerald-300">1,248</strong> Members Online</span>
+                </div>
+
+                <!-- Profile Avatar with Verified Checkmark -->
+                <div class="relative w-28 h-28 sm:w-32 sm:h-32 mx-auto mb-6 animate-float">
+                    <div class="w-full h-full rounded-full p-1 bg-gradient-to-tr from-telegram via-cyan-400 to-emerald-400 shadow-2xl shadow-telegram/30">
+                        <div class="w-full h-full rounded-full bg-slatebg-900 flex items-center justify-center overflow-hidden relative">
+                            <!-- Stylized Monogram / Avatar Fallback -->
+                            <img src="https://placehold.co/240x240/0D1424/24A1DE?text=PB" 
+                                 alt="Pankaj Bhardwaj" 
+                                 class="w-full h-full object-cover"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden w-full h-full items-center justify-center bg-gradient-to-br from-slate-800 to-slate-950 text-3xl sm:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-telegram to-cyan-300">
+                                PB
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Verified Blue Tick Badge -->
+                    <div class="absolute bottom-1 right-1 bg-telegram text-white p-1.5 rounded-full ring-4 ring-slatebg-950 shadow-lg" title="Verified Official Channel">
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Headline & Hinglish Subheadline -->
+                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-3">
+                    Pankaj Bhardwaj
+                </h1>
+                <p class="text-telegram font-semibold text-sm sm:text-base tracking-wide uppercase mb-4">
+                    @PankajBhardwajOfficial • 25,000+ Active Subscribers
+                </p>
+                <p class="text-slate-300 text-base sm:text-lg max-w-xl mx-auto leading-relaxed mb-8">
+                    रोज़ाना सबसे तेज़ अपडेट्स, Exclusive Insights, और Free Resources पाने के लिए आज ही हमारे Official Telegram Channel से जुड़ें। 100% Free Joining!
+                </p>
+
+                <!-- Primary CTA Button -->
+                <div class="flex flex-col items-center justify-center gap-3">
+                    <a href="https://t.me/+p0jyR64bROQ2ZTJl" target="_blank" rel="noopener noreferrer"
+                       class="group relative w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-gradient-to-r from-telegram to-cyan-500 hover:from-telegram-dark hover:to-cyan-600 text-white font-bold text-lg shadow-xl shadow-telegram/30 hover:shadow-telegram/50 transform hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200">
+                        <svg class="w-6 h-6 text-white transition-transform duration-200 group-hover:scale-110" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                        </svg>
+                        <span>Join Telegram Channel Now</span>
+                    </a>
+
+                    <!-- Subtle Urgency / Countdown Timer & Copy Link Option -->
+                    <div class="flex flex-wrap items-center justify-center gap-3 mt-2 text-xs sm:text-sm text-slate-400">
+                        <span class="inline-flex items-center gap-1.5 bg-slatebg-900/90 border border-slate-800 px-3 py-1.5 rounded-xl">
+                            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Free Invite Link Expires in: <strong id="countdown-timer" class="text-amber-300 font-mono">14:59</strong>
+                        </span>
+
+                        <button id="copy-link-btn" type="button"
+                                class="inline-flex items-center gap-1.5 bg-slatebg-900/90 hover:bg-slatebg-800 border border-slate-800 px-3 py-1.5 rounded-xl text-slate-300 hover:text-white transition-colors cursor-pointer">
+                            <svg class="w-4 h-4 text-telegram" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                            </svg>
+                            <span id="copy-btn-text">Copy Invite Link</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 2. KEY HIGHLIGHTS / BENEFITS SECTION -->
+        <section class="py-12 sm:py-16 px-4 sm:px-6 bg-slatebg-900/50 border-y border-slate-800/70">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+                    <span class="text-telegram font-semibold text-xs sm:text-sm uppercase tracking-wider">Why Join Us?</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1.5">चैनल जॉइन करने के खास फायदे</h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-2">सही जानकारी और तेज़ अपडेट्स के लिए हजारों लोग पहले से ही जुड़े हुए हैं।</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <!-- Benefit Card 1 -->
+                    <div class="bg-slatebg-900 border border-slate-800 hover:border-telegram/50 rounded-2xl p-6 transition-all duration-200 hover:-translate-y-1 shadow-lg">
+                        <div class="w-12 h-12 rounded-xl bg-telegram/15 text-telegram flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Exclusive Updates</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            सबसे पहले और सटीक अपडेट्स सीधे आपके फोन पर, बिना किसी देरी या फालतू शोर के।
+                        </p>
+                    </div>
+
+                    <!-- Benefit Card 2 -->
+                    <div class="bg-slatebg-900 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-6 transition-all duration-200 hover:-translate-y-1 shadow-lg">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Daily Insights</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            रोज़ाना काम आने वाली खास Tips, Deep Analysis और ज़रूरी जानकारी आसान भाषा में।
+                        </p>
+                    </div>
+
+                    <!-- Benefit Card 3 -->
+                    <div class="bg-slatebg-900 border border-slate-800 hover:border-cyan-500/50 rounded-2xl p-6 transition-all duration-200 hover:-translate-y-1 shadow-lg">
+                        <div class="w-12 h-12 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Direct Community</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Pankaj Bhardwaj की सक्रिय कम्युनिटी से जुड़ें और सही मार्गदर्शन प्राप्त करें।
+                        </p>
+                    </div>
+
+                    <!-- Benefit Card 4 -->
+                    <div class="bg-slatebg-900 border border-slate-800 hover:border-purple-500/50 rounded-2xl p-6 transition-all duration-200 hover:-translate-y-1 shadow-lg">
+                        <div class="w-12 h-12 rounded-xl bg-purple-500/15 text-purple-400 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Free Resources</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            सभी Subscribers के लिए नियमित रूप से Free Guides, PDFs और विशेष सामग्री।
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. STEP-BY-STEP 'HOW TO JOIN' SECTION -->
+        <section class="py-14 sm:py-20 px-4 sm:px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10 sm:mb-12">
+                    <span class="text-emerald-400 font-semibold text-xs sm:text-sm uppercase tracking-wider">Simple 3-Step Process</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1.5">Telegram Channel कैसे Join करें?</h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-2">सिर्फ 30 सेकंड में हमारे चैनल से जुड़ने के लिए नीचे दिए गए आसान स्टेप्स फॉलो करें:</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Step 1 -->
+                    <div class="relative bg-slatebg-900 border border-slate-800 rounded-2xl p-6 text-center">
+                        <div class="w-10 h-10 rounded-full bg-telegram text-white font-extrabold text-base flex items-center justify-center mx-auto mb-4 shadow-lg shadow-telegram/30">
+                            1
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Install Telegram App</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            अगर आपके फोन में Telegram नहीं है, तो Play Store या App Store से पहले Telegram डाउनलोड करें।
+                        </p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="relative bg-slatebg-900 border border-slate-800 rounded-2xl p-6 text-center">
+                        <div class="w-10 h-10 rounded-full bg-telegram text-white font-extrabold text-base flex items-center justify-center mx-auto mb-4 shadow-lg shadow-telegram/30">
+                            2
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Click Join Button</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            इस पेज पर दिए गए <span class="text-telegram font-medium">"Join Telegram Channel Now"</span> बटन पर क्लिक करें।
+                        </p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="relative bg-slatebg-900 border border-slate-800 rounded-2xl p-6 text-center">
+                        <div class="w-10 h-10 rounded-full bg-emerald-500 text-white font-extrabold text-base flex items-center justify-center mx-auto mb-4 shadow-lg shadow-emerald-500/30">
+                            3
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Tap 'Join Channel'</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Telegram खुलने के बाद नीचे दिख रहे <span class="text-emerald-400 font-medium">"JOIN"</span> बटन पर टैप करें और अपडेट्स पाना शुरू करें।
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bottom Conversion Box -->
+                <div class="mt-12 bg-gradient-to-br from-slatebg-900 via-slatebg-800 to-slatebg-900 border border-telegram/30 rounded-3xl p-6 sm:p-10 text-center shadow-2xl">
+                    <h3 class="text-xl sm:text-2xl font-bold text-white mb-3">
+                        देर न करें! अभी Pankaj Bhardwaj Official से जुड़ें
+                    </h3>
+                    <p class="text-slate-300 text-sm sm:text-base max-w-lg mx-auto mb-6">
+                        केवल हमारे असली Telegram चैनल से ही जुड़ें। नीचे दिए गए डायरेक्ट इनवाइट लिंक पर क्लिक करें।
+                    </p>
+                    <a href="https://t.me/+p0jyR64bROQ2ZTJl" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2.5 w-full sm:w-auto px-8 py-4 rounded-2xl bg-telegram hover:bg-telegram-dark text-white font-bold text-base sm:text-lg shadow-lg shadow-telegram/30 transition-all duration-200">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                        </svg>
+                        <span>Open in Telegram App</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 border-t border-slate-800/80 py-8 px-4 text-center text-xs sm:text-sm text-slate-500">
+        <div class="max-w-5xl mx-auto space-y-2">
+            <p class="font-medium text-slate-400">© 2026 Pankaj Bhardwaj Official. All Rights Reserved.</p>
+            <p class="max-w-xl mx-auto text-xs text-slate-500">
+                Disclaimer: This channel is for educational and informational purposes only. Always verify official links before joining.
+            </p>
+        </div>
+    </footer>
+
+    <!-- 4. STICKY BOTTOM CTA BAR FOR MOBILE SCREENS -->
+    <div class="fixed bottom-0 inset-x-0 z-50 sm:hidden bg-slatebg-900/95 backdrop-blur-lg border-t border-slate-800 px-4 py-3 shadow-2xl">
+        <a href="https://t.me/+p0jyR64bROQ2ZTJl" target="_blank" rel="noopener noreferrer"
+           class="flex items-center justify-center gap-2.5 w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-telegram to-cyan-500 active:scale-[0.99] text-white font-bold text-base shadow-lg shadow-telegram/30">
+            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+            <span>Join Telegram Channel</span>
+        </a>
+    </div>
+
+    <!-- Custom Toast Notification for Clipboard Copy -->
+    <div id="toast-notification" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-sm font-medium shadow-xl">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+        </svg>
+        <span>Telegram Invite Link Copied!</span>
+    </div>
+
+    <!-- Interactive Script for Live Member Counter, Countdown Timer & Copy Button -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const inviteUrl = 'https://t.me/+p0jyR64bROQ2ZTJl';
+
+            // 1. Subtle Live Online Member Fluctuation
+            const onlineEl = document.getElementById('online-count');
+            let baseOnline = 1248;
+            setInterval(() => {
+                const delta = Math.floor(Math.random() * 7) - 3; // -3 to +3
+                baseOnline = Math.max(1180, baseOnline + delta);
+                if (onlineEl) {
+                    onlineEl.textContent = baseOnline.toLocaleString('en-IN');
+                }
+            }, 3500);
+
+            // 2. 15-Minute Session Countdown Timer
+            const timerEl = document.getElementById('countdown-timer');
+            let secondsRemaining = 14 * 60 + 59;
+            setInterval(() => {
+                if (secondsRemaining <= 0) {
+                    secondsRemaining = 15 * 60;
+                } else {
+                    secondsRemaining--;
+                }
+                const mins = String(Math.floor(secondsRemaining / 60)).padStart(2, '0');
+                const secs = String(secondsRemaining % 60).padStart(2, '0');
+                if (timerEl) {
+                    timerEl.textContent = `${mins}:${secs}`;
+                }
+            }, 1000);
+
+            // 3. Copy Invite Link using execCommand fallback
+            const copyBtn = document.getElementById('copy-link-btn');
+            const copyBtnText = document.getElementById('copy-btn-text');
+            const toast = document.getElementById('toast-notification');
+
+            if (copyBtn) {
+                copyBtn.addEventListener('click', () => {
+                    try {
+                        const tempInput = document.createElement('input');
+                        tempInput.value = inviteUrl;
+                        document.body.appendChild(tempInput);
+                        tempInput.select();
+                        document.execCommand('copy');
+                        document.body.removeChild(tempInput);
+
+                        copyBtnText.textContent = 'Copied!';
+                        toast.classList.remove('hidden');
+                        toast.classList.add('flex');
+
+                        setTimeout(() => {
+                            copyBtnText.textContent = 'Copy Invite Link';
+                            toast.classList.add('hidden');
+                            toast.classList.remove('flex');
+                        }, 2500);
+                    } catch (err) {
+                        console.error('Failed to copy link:', err);
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
